@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    
+    <!-- SEO Básico -->
+    <title>Clínica Dental Sonrisa Perfecta | Especialistas en Madrid</title>
+    <meta name="description" content="Recupera la salud y estética de tu boca sin dolor. Especialistas en implantes y ortodoncia en el centro de Madrid. ¡Primera visita gratis!">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sonrisa Perfecta | Clínica Dental en Madrid">
+    <meta property="og:description" content="Odontología de primer nivel y trato humano. Agenda tu diagnóstico gratuito en 3D hoy mismo.">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80">
+    <meta property="og:url" content="https://www.sonrisaperfectamadrid.es">
+
+    <!-- Schema.org Data (LocalBusiness) -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Dentist",
+      "name": "Clínica Dental Sonrisa Perfecta",
+      "image": "https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80",
+      "@id": "",
+      "url": "https://www.sonrisaperfectamadrid.es",
+      "telephone": "+34912345678",
+      "priceRange": "$$",
+      "address": {
+        "@type": "PostalAddress",
+        "streetAddress": "Calle Gran Vía 45",
+        "addressLocality": "Madrid",
+        "postalCode": "28013",
+        "addressCountry": "ES"
+      },
+      "geo": {
+        "@type": "GeoCoordinates",
+        "latitude": 40.4200000,
+        "longitude": -3.7037900
+      },
+      "openingHoursSpecification": {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": [
+          "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"
+        ],
+        "opens": "09:00",
+        "closes": "20:00"
+      }
+    }
+    </script>
+
+    <!-- Google Fonts: Outfit (Display) & Inter (Body) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+        /* 🎨 VARIABLES DE DISEÑO (Tema Oscuro Premium) */
+        :root {
+            /* Colores: Fondo Negro, Azul fuerte y Morado vibrante */
+            --color-primary: #170f2f; /* Deep Purple/Black fallback */
+            --color-white: #020617; /* Background principal casi negro oscuro */
+            
+            --color-secondary: #8b5cf6; /* Violet 500 (Acento Morado) */
+            --color-blue: #3b82f6; /* Azul fuerte secundario */
+            
+            --color-accent: #0f172a; /* Slate 900 (Fondo tarjetas/secciones oscuras) */
+            
+            --color-text-dark: #f8fafc; /* Slate 50 (Textos principales claros) */
+            --color-text-light: #cbd5e1; /* Slate 300 (Textos secundarios) */
+            
+            --font-display: 'Outfit', sans-serif;
+            --font-body: 'Inter', sans-serif;
+            
+            --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            --shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.5), 0 4px 6px -2px rgba(0, 0, 0, 0.3);
+            --border-radius: 12px;
+        }
+
+        /* ♻️ RESET BÁSICO */
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        html { scroll-behavior: smooth; }
+        body {
+            font-family: var(--font-body);
+            color: var(--color-text-light);
+            line-height: 1.6;
+            background-color: var(--color-white);
+            overflow-x: hidden;
+        }
+        h1, h2, h3, h4 { font-family: var(--font-display); color: var(--color-text-dark); line-height: 1.2; }
+        a { text-decoration: none; color: inherit; }
+        img { max-width: 100%; height: auto; display: block; }
+
+        /* 📐 UTILIDADES DE LAYOUT */
+        .container { width: 100%; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        .section-padding { padding: 80px 0; }
+        .text-center { text-align: center; }
+        
+        .section-header { margin-bottom: 50px; text-align: center; }
+        .section-header h2 { font-size: 2.5rem; margin-bottom: 16px; }
+        .section-header p { font-size: 1.125rem; max-width: 600px; margin: 0 auto; color: var(--color-text-light); }
+
+        /* 🔘 BOTONES */
+        .btn {
+            display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+            padding: 14px 28px; border-radius: 50px; font-weight: 600; font-family: var(--font-display); font-size: 1rem;
+            cursor: pointer; transition: var(--transition); border: none;
+        }
+        .btn-primary {
+            background: linear-gradient(135deg, var(--color-secondary) 0%, var(--color-blue) 100%);
+            color: #fff;
+            box-shadow: 0 4px 14px rgba(139, 92, 246, 0.4);
+        }
+        .btn-primary:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(139, 92, 246, 0.6);
+        }
+        .btn-outline {
+            background-color: transparent;
+            color: var(--color-text-dark);
+            border: 2px solid var(--color-secondary);
+        }
+        .btn-outline:hover {
+            background-color: var(--color-secondary);
+            color: #fff;
+        }
+
+        /* 1️⃣ HEADER / NAV */
+        header {
+            position: fixed; top: 0; left: 0; right: 0;
+            background-color: rgba(2, 6, 23, 0.85); /* Black translúcido */
+            backdrop-filter: blur(12px);
+            z-index: 1000; transition: var(--transition);
+            border-bottom: 1px solid rgba(255,255,255,0.05);
+        }
+        header.scrolled { box-shadow: 0 2px 20px rgba(0,0,0,0.5); }
+        
+        .navbar { display: flex; align-items: center; justify-content: space-between; height: 80px; }
+        .logo { display: flex; align-items: center; gap: 10px; font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; color: var(--color-text-dark); }
+        .logo i { color: var(--color-secondary); }
+        
+        .nav-menu { display: none; }
+        .menu-toggle { display: block; background: none; border: none; font-size: 2rem; color: var(--color-text-dark); cursor: pointer; }
+
+        @media (min-width: 992px) {
+            .nav-menu { display: flex; align-items: center; gap: 32px; list-style: none; }
+            .nav-menu a { font-weight: 500; transition: var(--transition); color: var(--color-text-light); }
+            .nav-menu a:hover { color: var(--color-secondary); }
+            .menu-toggle { display: none; }
+        }
+
+        .nav-menu.active {
+            display: flex; flex-direction: column; position: absolute; top: 80px; left: 0; right: 0;
+            background-color: var(--color-white); padding: 20px; box-shadow: 0 10px 15px rgba(0,0,0,0.5); gap: 20px; text-align: center;
+        }
+
+        /* 2️⃣ HERO / PORTADA */
+        .hero {
+            padding-top: 120px; padding-bottom: 60px;
+            background: radial-gradient(circle at top right, rgba(139, 92, 246, 0.15) 0%, var(--color-white) 60%);
+        }
+        .hero-grid { display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; }
+        .hero-content h1 { font-size: 2.8rem; margin-bottom: 20px; letter-spacing: -1px; }
+        .hero-content h1 span { color: var(--color-secondary); text-shadow: 0 0 20px rgba(139,92,246,0.3); }
+        .hero-content p { font-size: 1.125rem; margin-bottom: 30px; color: var(--color-text-light); }
+        .hero-buttons { display: flex; flex-direction: column; gap: 16px; }
+        
+        .hero-image { position: relative; }
+        .hero-image img { border-radius: 20px; box-shadow: var(--shadow); object-fit: cover; aspect-ratio: 4/3; }
+        .hero-image::after {
+            content: ''; position: absolute; inset: 0; border-radius: 20px;
+            box-shadow: inset 0 0 0 1px rgba(255,255,255,0.1); pointer-events: none;
+        }
+        .badge-floating {
+            position: absolute; bottom: -20px; left: -20px;
+            background: rgba(15, 23, 42, 0.9); backdrop-filter: blur(10px); border: 1px solid rgba(255,255,255,0.1);
+            padding: 16px 24px; border-radius: 16px; box-shadow: var(--shadow);
+            display: flex; align-items: center; gap: 12px;
+        }
+        .badge-floating .icon { background: rgba(139, 92, 246, 0.2); padding: 10px; border-radius: 50%; color: var(--color-secondary); }
+        .badge-floating strong { display: block; color: var(--color-text-dark); font-family: var(--font-display); font-size: 1.2rem; }
+
+        @media (min-width: 992px) {
+            .hero { padding-top: 160px; padding-bottom: 100px; }
+            .hero-grid { grid-template-columns: 1fr 1fr; gap: 60px; }
+            .hero-content h1 { font-size: 4rem; }
+            .hero-buttons { flex-direction: row; }
+            .badge-floating { bottom: 40px; left: -40px; }
+        }
+
+        /* 3️⃣ SOBRE NOSOTROS */
+        .about-grid { display: grid; grid-template-columns: 1fr; gap: 40px; align-items: center; }
+        .about-image img { border-radius: 16px; box-shadow: var(--shadow); }
+        .about-content h2 { font-size: 2.5rem; margin-bottom: 20px; }
+        .about-content p { margin-bottom: 16px; font-size: 1.05rem; }
+        
+        @media (min-width: 992px) {
+            .about-grid { grid-template-columns: 1fr 1fr; gap: 80px; }
+            .about-image { order: 2; } .about-content { order: 1; }
+        }
+
+        /* 4️⃣ SERVICIOS */
+        .services { background-color: var(--color-accent); }
+        .services-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+        .service-card {
+            background: rgba(255, 255, 255, 0.03); border: 1px solid rgba(255,255,255,0.05);
+            padding: 32px; border-radius: 16px; box-shadow: var(--shadow);
+            transition: var(--transition); position: relative; overflow: hidden;
+        }
+        .service-card:hover { transform: translateY(-5px); border-color: rgba(139, 92, 246, 0.3); background: rgba(255,255,255,0.05); }
+        .service-icon {
+            width: 60px; height: 60px; background: rgba(139, 92, 246, 0.1); border-radius: 12px;
+            display: flex; align-items: center; justify-content: center;
+            color: var(--color-secondary); margin-bottom: 20px;
+        }
+        .service-card h3 { font-size: 1.5rem; margin-bottom: 12px; color: var(--color-text-dark); }
+        .service-card p { margin-bottom: 20px; font-size: 0.95rem; }
+        .service-price { font-weight: 600; color: var(--color-blue); font-size: 1.1rem; }
+        .badge-popular {
+            position: absolute; top: 16px; right: 16px;
+            background: linear-gradient(135deg, var(--color-secondary), var(--color-blue)); color: #fff;
+            padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; font-family: var(--font-display);
+        }
+
+        @media (min-width: 768px) { .services-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 992px) { .services-grid { grid-template-columns: repeat(3, 1fr); } }
+
+        /* 5️⃣ POR QUÉ ELEGIRNOS */
+        .features-grid { display: grid; grid-template-columns: 1fr; gap: 24px; }
+        .feature-item {
+            display: flex; gap: 16px; padding: 24px;
+            background: rgba(255,255,255,0.02); border-radius: 12px; border: 1px solid rgba(255,255,255,0.05);
+            transition: var(--transition);
+        }
+        .feature-item:hover { border-color: var(--color-secondary); background: rgba(139, 92, 246, 0.05); }
+        .feature-icon { color: var(--color-secondary); flex-shrink: 0; filter: drop-shadow(0 0 8px rgba(139,92,246,0.3)); }
+        .feature-content h4 { font-size: 1.2rem; margin-bottom: 8px; color: var(--color-text-dark); }
+        .feature-content p { font-size: 0.9rem; margin: 0; }
+
+        @media (min-width: 768px) { .features-grid { grid-template-columns: repeat(2, 1fr); } }
+        @media (min-width: 992px) { .features-grid { grid-template-columns: repeat(3, 1fr); } }
+
+        /* 6️⃣ TESTIMONIOS */
+        .testimonials { background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-accent) 100%); position: relative; }
+        .testimonials::before { content: ''; position: absolute; inset: 0; background: url('data:image/svg+xml;utf8,<svg width="20" height="20" xmlns="http://www.w3.org/2000/svg"><circle cx="2" cy="2" r="1" fill="rgba(255,255,255,0.05)"/></svg>') repeat; }
+        .test-grid { display: grid; grid-template-columns: 1fr; gap: 24px; position: relative; z-index: 1; }
+        .test-card {
+            background: rgba(255,255,255,0.05); border: 1px solid rgba(255,255,255,0.1);
+            padding: 32px; border-radius: 16px; backdrop-filter: blur(10px);
+        }
+        .stars { color: var(--color-secondary); margin-bottom: 16px; display: flex; gap: 4px; filter: drop-shadow(0 0 5px rgba(139,92,246,0.5)); }
+        .test-card p { font-style: italic; font-size: 1.05rem; margin-bottom: 20px; color: rgba(255,255,255,0.9); }
+        .test-author { font-weight: 600; font-family: var(--font-display); display: block; color: var(--color-text-dark); }
+        .test-location { font-size: 0.85rem; opacity: 0.7; }
+
+        @media (min-width: 768px) { .test-grid { grid-template-columns: repeat(3, 1fr); } }
+
+        /* 7️⃣ GALERÍA */
+        .gallery-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+        .gallery-item img { border-radius: 12px; object-fit: cover; aspect-ratio: 1/1; width: 100%; transition: var(--transition); border: 1px solid rgba(255,255,255,0.1); }
+        .gallery-item img:hover { transform: scale(1.05); border-color: var(--color-secondary); }
+        @media (min-width: 992px) { .gallery-grid { grid-template-columns: repeat(4, 1fr); } }
+
+        /* 8️⃣ CONTACTO */
+        .contact { background-color: var(--color-accent); position: relative; }
+        .contact-grid {
+            display: grid; grid-template-columns: 1fr; gap: 0;
+            background: rgba(255,255,255,0.02); border-radius: 20px; overflow: hidden; box-shadow: var(--shadow);
+            border: 1px solid rgba(255,255,255,0.05);
+        }
+        
+        .contact-info { padding: 40px 30px; background: linear-gradient(to bottom, rgba(139,92,246,0.1), transparent); border-right: 1px solid rgba(255,255,255,0.05); }
+        .contact-info h3 { color: var(--color-text-dark); font-size: 2rem; margin-bottom: 16px; }
+        .contact-info p { opacity: 0.8; margin-bottom: 32px; }
+        
+        .contact-item { display: flex; align-items: flex-start; gap: 16px; margin-bottom: 24px; }
+        .contact-item i { color: var(--color-secondary); background: rgba(139, 92, 246, 0.1); padding: 12px; border-radius: 50%; }
+        .contact-item h5 { font-size: 1.1rem; margin-bottom: 4px; color: var(--color-text-dark); }
+        .contact-item p, .contact-item a { color: var(--color-text-light); font-size: 0.95rem; }
+        .contact-item a:hover { color: var(--color-secondary); }
+
+        .contact-form-container { padding: 40px 30px; }
+        .form-group { margin-bottom: 20px; }
+        .form-label { display: block; margin-bottom: 8px; font-weight: 500; color: var(--color-text-dark); }
+        .form-input, .form-textarea { width: 100%; padding: 14px; border: 1px solid rgba(255,255,255,0.1); border-radius: 8px; font-family: var(--font-body); font-size: 1rem; transition: var(--transition); background: rgba(0,0,0,0.2); color: var(--color-text-dark); }
+        .form-input:focus, .form-textarea:focus { outline: none; border-color: var(--color-secondary); box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.2); }
+        .form-textarea { resize: vertical; min-height: 120px; }
+        .map-container { width: 100%; height: 300px; margin-top: 40px; border-radius: 16px; overflow: hidden; border: 1px solid rgba(255,255,255,0.1); filter: invert(90%) hue-rotate(180deg); }
+
+        @media (min-width: 992px) {
+            .contact-grid { grid-template-columns: 1fr 1.5fr; gap: 0; }
+            .contact-info, .contact-form-container { padding: 60px; }
+        }
+
+        /* 9️⃣ FOOTER */
+        footer { background-color: #020617; color: var(--color-text-light); padding: 60px 0 20px; border-top: 1px solid rgba(255,255,255,0.05); }
+        .footer-grid { display: grid; grid-template-columns: 1fr; gap: 40px; margin-bottom: 40px; }
+        .footer-logo { font-family: var(--font-display); font-size: 1.5rem; font-weight: 800; color: var(--color-text-dark); margin-bottom: 16px; display: inline-block; }
+        .footer-socials { display: flex; gap: 16px; margin-top: 20px; }
+        .footer-socials a { color: var(--color-text-dark); background: rgba(255,255,255,0.05); width: 40px; height: 40px; display: flex; align-items: center; justify-content: center; border-radius: 50%; transition: var(--transition); }
+        .footer-socials a:hover { background: var(--color-secondary); color: #fff; }
+        .footer-bottom { text-align: center; border-top: 1px solid rgba(255,255,255,0.05); padding-top: 20px; font-size: 0.9rem; }
+        
+        @media (min-width: 768px) { .footer-grid { grid-template-columns: 2fr 1fr 1fr; } }
+
+        /* 💬 WHATSAPP FLOTANTE */
+        .whatsapp-float {
+            position: fixed; bottom: 24px; right: 24px;
+            background: linear-gradient(135deg, #128c7e, #25d366); color: white;
+            width: 60px; height: 60px; border-radius: 50%;
+            display: flex; align-items: center; justify-content: center;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.4);
+            z-index: 1000; transition: var(--transition);
+        }
+        .whatsapp-float:hover { transform: scale(1.1); box-shadow: 0 15px 30px rgba(37, 211, 102, 0.6); }
+
+        /* FADE IN ANIMATIONS */
+        .fade-in { opacity: 0; transform: translateY(30px); transition: opacity 0.8s ease, transform 0.8s ease; }
+        .fade-in.is-visible { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body>
+
+    <!-- 1. HEADER / NAV -->
+    <header id="header">
+        <div class="container navbar">
+            <a href="#" class="logo">
+                <i data-lucide="shield-plus"></i> Sonrisa Perfecta
+            </a>
+            
+            <nav>
+                <ul class="nav-menu" id="nav-menu">
+                    <li><a href="#inicio" class="nav-link">Inicio</a></li>
+                    <li><a href="#servicios" class="nav-link">Tratamientos</a></li>
+                    <li><a href="#nosotros" class="nav-link">La Clínica</a></li>
+                    <li><a href="#contacto" class="btn btn-primary" style="padding: 10px 20px; margin-left:10px;">Pedir cita</a></li>
+                </ul>
+            </nav>
+
+            <button class="menu-toggle" id="menu-toggle" aria-label="Abrir menú">
+                <i data-lucide="menu"></i>
+            </button>
+        </div>
+    </header>
+
+    <!-- 2. HERO / PORTADA -->
+    <section class="hero" id="inicio">
+        <div class="container hero-grid">
+            <div class="hero-content fade-in">
+                <h1>Vuelve a sonreír con total <span>seguridad y sin dolor</span></h1>
+                <p>Especialistas en la ciudad de Madrid en implantes dentales y ortodoncia. Un ambiente relajado, tecnología 3D y atención por dentistas que realmente se preocupan por ti.</p>
+                <div class="hero-buttons">
+                    <a href="#contacto" class="btn btn-primary">
+                        Agendar primera visita GRATIS <i data-lucide="arrow-right"></i>
+                    </a>
+                    <a href="#servicios" class="btn btn-outline">Conocer tratamientos</a>
+                </div>
+            </div>
+            
+            <div class="hero-image fade-in">
+                <img src="https://images.unsplash.com/photo-1606811841689-23dfddce3e95?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Paciente sonriendo en Clínica Dental Madrid" loading="lazy">
+                <div class="badge-floating">
+                    <div class="icon"><i data-lucide="star"></i></div>
+                    <div>
+                        <strong>4.9/5 Estrellas</strong>
+                        <p>+500 pacientes felices</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. SOBRE NOSOTROS -->
+    <section class="section-padding" id="nosotros">
+        <div class="container about-grid">
+            <div class="about-content fade-in">
+                <!-- Sección: Sobre Nosotros -->
+                <h2>Tu clínica de confianza en el corazón de Madrid</h2>
+                <p>Durante más de 12 años, <strong>Clínica Dental Sonrisa Perfecta</strong> ha cuidado de la salud bucodental de familias madrileñas. Nuestra misión es simple: queremos cambiar la forma en la que vas al dentista.</p>
+                <p>Sabemos que ir al dentista puede generar ansiedad. Por eso, hemos diseñado nuestra clínica como un espacio de calma. Todo nuestro personal está capacitado para tratar a pacientes con fobia dental, utilizando anestesia focalizada e indolora y explicándote cada paso del proceso de forma transparente.</p>
+                <p><strong>Detrás de cada sonrisa hay personas.</strong> El Dr. García y su equipo se aseguran de que te sientas escuchado y protegido en todo momento.</p>
+            </div>
+            <div class="about-image fade-in">
+                <img src="https://images.unsplash.com/photo-1588776814546-1ffcf47267a5?ixlib=rb-4.0.3&auto=format&fit=crop&w=1000&q=80" alt="Equipo médico de Clínica Sonrisa Perfecta" loading="lazy">
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. SERVICIOS -->
+    <section class="services section-padding" id="servicios">
+        <div class="container">
+            <!-- Sección: Servicios -->
+            <div class="section-header fade-in">
+                <h2>Tratamientos Especializados</h2>
+                <p>Cubrimos todas las especialidades bajo un mismo techo para tu mayor comodidad. Materiales de primera calidad y diagnósticos de vanguardia.</p>
+            </div>
+
+            <div class="services-grid">
+                <div class="service-card fade-in">
+                    <span class="badge-popular">Más solicitado</span>
+                    <div class="service-icon"><i data-lucide="heart-pulse"></i></div>
+                    <h3>Implantes Dentales</h3>
+                    <p>Recupera dientes perdidos con implantes de titanio biocompatibles. Cirugía mínimamente invasiva guiada por ordenador.</p>
+                    <span class="service-price">Valoración Gratuita</span>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i data-lucide="smile"></i></div>
+                    <h3>Ortodoncia Invisible</h3>
+                    <p>Alineadores transparentes invisibles a simple vista. Corrige tu mordida de forma cómoda y sin las molestias de los brackets metálicos.</p>
+                    <span class="service-price">Consultar planes</span>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i data-lucide="sparkles"></i></div>
+                    <h3>Estética y Blanqueamiento</h3>
+                    <p>Diseño digital de sonrisa, carillas de porcelana ultraginas y sesiones de blanqueamiento con luz LED fría segura.</p>
+                    <span class="service-price">Desde 150€</span>
+                </div>
+
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i data-lucide="shield"></i></div>
+                    <h3>Odontología General</h3>
+                    <p>Limpiezas profundas, prevención, tratamiento de caries y cuidado continuo de tus encías para que tu boca esté siempre sana.</p>
+                    <span class="service-price">Revisión Gratuita</span>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i data-lucide="baby"></i></div>
+                    <h3>Odontopediatría</h3>
+                    <p>Cuidamos las sonrisas de los más pequeños con un enfoque divertido y educativo, para que ir al dentista no sea un trauma.</p>
+                    <span class="service-price">Consultar planes</span>
+                </div>
+                
+                <div class="service-card fade-in">
+                    <div class="service-icon"><i data-lucide="zap"></i></div>
+                    <h3>Urgencias Dentales</h3>
+                    <p>Atención prioritaria para dolor agudo, fracturas o pérdida de piezas. Te atendemos el mismo día para calmar tu dolor.</p>
+                    <span class="service-price">Llamar urgente</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. POR QUÉ ELEGIRNOS -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Por qué nos eligen en Madrid</h2>
+                <p>Nuestra diferencia no solo está en la tecnología, sino en el trato humano.</p>
+            </div>
+
+            <div class="features-grid">
+                <div class="feature-item fade-in">
+                    <i data-lucide="check-circle-2" class="feature-icon" width="32" height="32"></i>
+                    <div class="feature-content">
+                        <h4>Atención para fobia dental</h4>
+                        <p>Técnicas de relajación y protocolos de anestesia sin dolor.</p>
+                    </div>
+                </div>
+                <div class="feature-item fade-in">
+                    <i data-lucide="microscope" class="feature-icon" width="32" height="32"></i>
+                    <div class="feature-content">
+                        <h4>Tecnología 3D</h4>
+                        <p>Escáner intraoral sin moldes de pasta incómodos.</p>
+                    </div>
+                </div>
+                <div class="feature-item fade-in">
+                    <i data-lucide="medal" class="feature-icon" width="32" height="32"></i>
+                    <div class="feature-content">
+                        <h4>Profesionales Titulados</h4>
+                        <p>Medicina basada en evidencia con capacitación continua.</p>
+                    </div>
+                </div>
+                <div class="feature-item fade-in">
+                    <i data-lucide="calendar-clock" class="feature-icon" width="32" height="32"></i>
+                    <div class="feature-content">
+                        <h4>Citas Flexibles</h4>
+                        <p>Horario continuo de 09:00 a 20:00 para adaptarnos a tu jornada.</p>
+                    </div>
+                </div>
+                <div class="feature-item fade-in">
+                    <i data-lucide="credit-card" class="feature-icon" width="32" height="32"></i>
+                    <div class="feature-content">
+                        <h4>Facilidades de pago</h4>
+                        <p>Financiación a tu medida hasta en 24 meses sin intereses.</p>
+                    </div>
+                </div>
+                <div class="feature-item fade-in">
+                    <i data-lucide="heart-handshake" class="feature-icon" width="32" height="32"></i>
+                    <div class="feature-content">
+                        <h4>Garantía Escrita</h4>
+                        <p>Materiales de primera marca con garantía de durabilidad.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 6. TESTIMONIOS -->
+    <section class="testimonials section-padding">
+        <!-- REEMPLAZAR CON TESTIMONIOS REALES -->
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Lo que opinan nuestros pacientes</h2>
+                <p>La confianza se gana con resultados reales y trato excelente.</p>
+            </div>
+
+            <div class="test-grid">
+                <div class="test-card fade-in">
+                    <div class="stars">
+                        <i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i>
+                    </div>
+                    <p>"Llegué temblando por una mala experiencia previa en otra clínica. El doctor me explicó todo con calma. Me pusieron dos implantes y no me enteré literalmente de nada. Maravillosos."</p>
+                    <span class="test-author">Carlos Ruiz</span>
+                    <span class="test-location">Paciente de Implantes, Madrid</span>
+                </div>
+                
+                <div class="test-card fade-in">
+                    <div class="stars">
+                        <i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i>
+                    </div>
+                    <p>"Llevo la ortodoncia invisible desde hace 6 meses. Además de que no se nota nada, las revisiones son rápidas porque el escáner 3D lo hace todo fácil. El staff es súper simpático."</p>
+                    <span class="test-author">María T.</span>
+                    <span class="test-location">Ortodoncia, Madrid Centro</span>
+                </div>
+
+                <div class="test-card fade-in">
+                    <div class="stars">
+                        <i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i><i data-lucide="star" fill="currentColor"></i>
+                    </div>
+                    <p>"Mi limpieza anual y blanqueamiento siempre lo hago aquí. Respetan la hora, el box está siempre impoluto y te hacen sentir como en casa. Completamente recomendada."</p>
+                    <span class="test-author">Roberto S.</span>
+                    <span class="test-location">Estética, Madrid</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 7. GALERÍA -->
+    <section class="section-padding">
+        <div class="container">
+            <div class="section-header fade-in">
+                <h2>Nuestras Instalaciones</h2>
+            </div>
+            <!-- COMPLETAR: reemplazar imágenes por fotos reales del negocio -->
+            <div class="gallery-grid fade-in">
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Box dental moderno" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598256989800-fea5ce5904bc?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Recepción clínica dental" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1629909615184-74f495363b67?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Instrumental esterilizado" loading="lazy"></div>
+                <div class="gallery-item"><img src="https://images.unsplash.com/photo-1598256989410-b4bdc7e7b084?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80" alt="Sala de espera" loading="lazy"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 8. CONTACTO / CTA FINAL -->
+    <section class="contact section-padding" id="contacto">
+        <div class="container">
+            <div class="contact-grid">
+                
+                <div class="contact-info">
+                    <h3>¿Listo para volver a sonreír?</h3>
+                    <p>Contacta con nosotros hoy y reserva tu primera valoración y diagnóstico 3D completamente gratis.</p>
+                    
+                    <div class="contact-item">
+                        <i data-lucide="phone"></i>
+                        <div>
+                            <h5>Llámanos</h5>
+                            <a href="tel:+34912345678"><strong>+34 912 345 678</strong></a>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i data-lucide="message-circle"></i>
+                        <div>
+                            <h5>WhatsApp Directo</h5>
+                            <a href="https://wa.me/34600111222?text=Hola,%20quisiera%20agendar%20una%20primera%20visita" target="_blank">+34 600 111 222</a>
+                        </div>
+                    </div>
+
+                    <div class="contact-item">
+                        <i data-lucide="map-pin"></i>
+                        <div>
+                            <h5>Visítanos</h5>
+                            <p>Calle Gran Vía 45, Planta 1<br>28013, Madrid</p>
+                        </div>
+                    </div>
+                    
+                    <div class="contact-item">
+                        <i data-lucide="clock"></i>
+                        <div>
+                            <h5>Horario de atención</h5>
+                            <p>Lunes a Viernes: 09:00 - 20:00<br>Sábados y Domingos: Cerrado</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="contact-form-container">
+                    <!-- Formulario visual funcional vía Formspree (crear ID real en produccion) -->
+                    <form action="https://formspree.io/f/xbjnqerq" method="POST">
+                        <div class="form-group">
+                            <label for="name" class="form-label">Nombre y Apellido</label>
+                            <input type="text" id="name" name="name" class="form-input" placeholder="Ej: Ana Pérez" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone" class="form-label">Teléfono de contacto</label>
+                            <input type="tel" id="phone" name="phone" class="form-input" placeholder="Ej: 600 000 000" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="treatment" class="form-label">¿En qué podemos ayudarte?</label>
+                            <select id="treatment" name="treatment" class="form-input">
+                                <option value="primera_visita">Primera valoración general (Gratis)</option>
+                                <option value="implantes">Información sobre Implantes</option>
+                                <option value="ortodoncia">Ortodoncia / Brackets</option>
+                                <option value="estetica">Estética y Blanqueamiento</option>
+                                <option value="urgencia">Urgencia por dolor (Mismo día)</option>
+                            </select>
+                        </div>
+                        <div class="form-group">
+                            <label for="message" class="form-label">Mensaje o preferencia horaria (Opcional)</label>
+                            <textarea id="message" name="message" class="form-textarea" placeholder="Me gustaría ir un martes por la tarde..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary" style="width:100%">Enviar solicitud de cita</button>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Mapa Google Maps -->
+            <div class="map-container fade-in">
+                <!-- Ubicacion real se pasa por la query q= -->
+                <iframe 
+                  src="https://maps.google.com/maps?q=Calle%20Gran%20V%C3%ADa%2045%2C%20Madrid&t=&z=15&ie=UTF8&iwloc=&output=embed"
+                  width="100%" 
+                  height="100%" 
+                  style="border:0;" 
+                  allowfullscreen="" 
+                  loading="lazy">
+                </iframe>
+            </div>
+        </div>
+    </section>
+
+    <!-- 9. FOOTER -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="footer-logo"><i data-lucide="shield-plus" style="display:inline-block; vertical-align:middle; color:var(--color-secondary);"></i> Sonrisa Perfecta</a>
+                    <p>Excelencia dental y trato humano en el corazón de Madrid. Cuidamos de tu boca como si fueras de nuestra familia.</p>
+                    <div class="footer-socials">
+                        <a href="#" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                        <a href="#" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                    </div>
+                </div>
+                
+                <div>
+                    <h4 style="color:var(--color-text-dark); margin-bottom:16px;">Enlaces Rápidos</h4>
+                    <ul style="list-style:none; display:flex; flex-direction:column; gap:8px;">
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#servicios">Especialidades</a></li>
+                        <li><a href="#nosotros">Quienes Somos</a></li>
+                        <li><a href="#contacto">Pedir Cita</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 style="color:var(--color-text-dark); margin-bottom:16px;">Legal</h4>
+                    <ul style="list-style:none; display:flex; flex-direction:column; gap:8px;">
+                        <li><a href="#">Aviso Legal</a></li>
+                        <li><a href="#">Política de Privacidad</a></li>
+                        <li><a href="#">Política de Cookies</a></li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Clínica Dental Sonrisa Perfecta. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- WHATSAPP FAB (OBLIGATORIO) -->
+    <!-- COMPLETAR: reemplazar el NÚMERO_COMPLETO por su real -->
+    <a href="https://wa.me/34600111222?text=Hola%2C%20me%20gustar%C3%ADa%20obtener%20m%C3%A1s%20informaci%C3%B3n%20sobre%20sus%20servicios" 
+       target="_blank" 
+       class="whatsapp-float"
+       aria-label="Contactar por WhatsApp">
+        <svg xmlns="http://www.w3.org/2000/svg" width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="lucide lucide-message-circle"><path d="m3 21 1.9-5.7a8.5 8.5 0 1 1 3.8 3.8z"/></svg>
+    </a>
+
+    <!-- SCRIPTS CORE -->
+    <script>
+        // Iniciar Lucide Icons
+        lucide.createIcons();
+
+        // Sticky Header Activo en scroll
+        const header = document.getElementById('header');
+        window.addEventListener('scroll', () => {
+            if (window.scrollY > 20) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Toggle del Menú Móvil
+        const menuToggle = document.getElementById('menu-toggle');
+        const navMenu = document.getElementById('nav-menu');
+        const navLinks = document.querySelectorAll('.nav-link');
+
+        menuToggle.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+        });
+
+        navLinks.forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+            });
+        });
+
+        // Intersection Observer para Fade-ins on scroll
+        const observerOptions = { root: null, rootMargin: '0px', threshold: 0.15 };
+        const observer = new IntersectionObserver((entries, observer) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('is-visible');
+                    observer.unobserve(entry.target);
+                }
+            });
+        }, observerOptions);
+
+        document.querySelectorAll('.fade-in').forEach(element => {
+            observer.observe(element);
+        });
+    </script>
+</body>
+</html>
